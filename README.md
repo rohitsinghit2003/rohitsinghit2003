@@ -15,7 +15,7 @@ Building my skills in Cloud Computing, Linux, Networking, and Automation.
 - 🎓 B.Tech Student passionate about technology and cloud computing.
 - ☁️ Interested in Cloud Engineering and DevOps.
 - 🐧 Learning Linux, system administration, and networking fundamentals.
-- 🐍 Exploring Python and Bash scripting for automation.
+- 🐍 Exploring Python and Bash scripting for automations.
 - 🚀 Focused on building real-world cloud projects.
 - 🎯 Preparing for entry-level Cloud Engineer opportunities.
 
