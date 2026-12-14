@@ -42,7 +42,7 @@ Building my skills in Cloud Computing, Linux, Networking, and Automation.
 - Git
 - GitHub
 - VS Code
-- Linux Terminal
+- Linux Terminals
 
 ---
 
